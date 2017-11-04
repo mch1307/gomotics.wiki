@@ -18,6 +18,8 @@ edit /etc/supervisor/conf.d/gomotics.conf as follows, customize the path of comm
     user=www-data
     environment=JEE_APIKEY="jeedom api key",JEE_URL="http://jeedom-host/core/api/jeeApi.php",LOG_LEVEL="INFO",LOG_PATH="stdout"
 
+gomotics parameters reference is available [here](https://github.com/mch1307/gomotics#env-variables)
+
 Update supervisor conf:
 
     sudo supervisorctl reread  
