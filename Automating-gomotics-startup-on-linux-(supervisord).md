@@ -1,5 +1,5 @@
-There are several ways to setup gomotics to be started at system boot on linux systems (systemV, upstart,.. )
-This small guide will use supervisor to manage the gomotics process
+There are several ways to setup gomotics to be started at system boot on linux systems (systemV, upstart,.. ).
+This small guide will use [supervisor](http://supervisord.org/) to manage the gomotics process
 
 ## Install supervisor
 
