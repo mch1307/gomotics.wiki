@@ -2,7 +2,9 @@
 ### NHC:
 IP module is needed and should be up and running on your LAN
 ### Jeedom:
-The script plugin must be installed 
+**Version 3.1.8 is required.**
+
+**The script plugin must be installed.**
 
 API key activated (Access, HTTP, JSON RPC and TTS)
 ![apisetup](https://user-images.githubusercontent.com/17752394/29483994-b50571d8-84b5-11e7-9a68-ff0b4b5739e3.jpg)
@@ -21,6 +23,11 @@ We will use the following example: a simple light setup as follows in NHC:
 Note that the action is linked to the "smartphone". This will ensure that the state is propagated on the IP module.
 
 ## Jeedom Object (room)
+**Starting with v0.4.0, gomotics can automatically create objects and underlying equipments and scripts in Jeedom.
+Activate this feature by correctly setting up the AutoCreateObjects and GMHostPort parameters.**
+
+The following shows how the setup in Jeedom shoud be done.
+
 Setup Jeedom object as room ("Lieux") have been setup in Niko, sharing the exact same name than the one defined in Niko Home Control.
 Case is not sensitive.
 
@@ -37,7 +44,7 @@ Create new equipment of type Script
 ![](http://i.imgur.com/xI7rhC2.png)
 ![](http://i.imgur.com/FcNnCN4.png)
 
-Now setup the different scripts that will allow the equipment to send commands and receive updates to/from gomotics. The script names must be switch and updState. The "info" one can be freely named (state in this doc)
+Now setup the different scripts (cmd) that will allow the equipment to send commands and receive updates to/from gomotics. The script names must be on/off/dim and updState. The "info" should be named "state".
 
 1. "state": info script: a script that will allow Jeedom to know the current state of the device:
 ![](http://i.imgur.com/OOH21ms.png)
