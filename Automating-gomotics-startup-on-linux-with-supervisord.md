@@ -16,7 +16,7 @@ edit /etc/supervisor/conf.d/gomotics.conf as follows, customize the path of comm
     stderr_logfile=/var/log/gomotics.log
     stdout_logfile=/var/log/gomotics.log
     user=www-data
-    environment=JEE_APIKEY="jeedom api key",JEE_URL="http://jeedom-host/core/api/jeeApi.php",LOG_LEVEL="INFO",LOG_PATH="stdout"
+    environment=JEE_APIKEY="jeedom api key",JEE_URL="http://jeedom-host/core/api/jeeApi.php",LOG_LEVEL="INFO",LOG_PATH="stdout",AUTO_CREATE_OBJECTS="Y"
 
 gomotics parameters reference is available [here](https://github.com/mch1307/gomotics#env-variables)
 
